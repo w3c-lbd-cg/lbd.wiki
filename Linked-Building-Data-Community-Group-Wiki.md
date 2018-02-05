@@ -1,1 +1,0 @@
-This wiki is meant to hold the set of use cases used to extract requirements for the different deliverables of the community group.
